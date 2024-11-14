@@ -1,7 +1,7 @@
 
 # Completed Tasks
 ## Add a logout button to every page 
-
+## Be alowed to send out invitations to a group
 
 Collection of Process, Interface, and Task pages.
 
