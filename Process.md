@@ -42,6 +42,7 @@ From the Landing Page, select My Groups.
 Select Join a Group.
 
 ![image](https://github.com/user-attachments/assets/468e9d54-a91f-4a2d-8bfc-6e8e3163009f)
+
 Enter the 6-digit join code provided to you by the group founder. Alternately check your email inbox for an invite to the group.
 
 # Selecting Cuisine Preferences
