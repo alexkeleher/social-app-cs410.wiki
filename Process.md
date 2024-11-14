@@ -25,14 +25,18 @@ Enter a name for the group and click create group.
 
 # Sending Group Invites
 ![image](https://github.com/user-attachments/assets/facbdf50-ee7a-4a2e-92cb-ba13c4fc88b0)
-From the Landing Page select My Groups. Select the group for which you would like to invite someone.
+From the Landing Page, select My Groups. 
+
+![image](https://github.com/user-attachments/assets/e2c6b408-5900-4f3f-a976-af2e0ac3843b)
+
+Select the group for which you would like to invite someone.
 
 ![image](https://github.com/user-attachments/assets/ac6534b0-57c0-4226-9558-e2b13e9c6817)
 Once at the group page there are two methods for inviting someone. You may send them a join code on the group page which they can use to join your group. Alternatively you may enter their email address and an invite will be sent to their email inbox.
 
 # Joining a Group
 ![image](https://github.com/user-attachments/assets/b4aafe60-2c15-4bd3-8a46-2de084e47a76)
-
+From the Landing Page, select My Groups. 
 
 # Selecting Cuisine Preferences
 ![image](https://github.com/user-attachments/assets/b1ed1476-c5dc-4478-9fd4-f05275b7d0a3)
