@@ -1,5 +1,6 @@
 
-# Creates a group 
+# Completed Tasks
+Add a logout button to every page 
 
 
 Collection of Process, Interface, and Task pages.
