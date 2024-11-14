@@ -7,7 +7,7 @@ The interface for the GroupEats application is designed to be user-friendly and 
 During the first use of GroupEats, the user will be prompted to input their name, email address and password. Their email and password will then be used to log in.
 
 <details>
-<summary style="color: blue; font-weight: bold;">Register</summary>
+<summary>Register</summary>
 <img src="https://github.com/user-attachments/assets/e8e8cf27-384e-4ce2-a734-0de6a2147132" alt="Register" />
 </details>
 
@@ -75,7 +75,7 @@ This process is extremely simple and starts back at the home page.
 Once there, the user simply enters a group name, and it gets created!
 
 <details>
-<summary="color: blue; font-weight: bold;">Create Group</summary>
+<summary>Create Group</summary>
 <img src="https://github.com/user-attachments/assets/b26412c5-eeeb-4d9e-b1d8-4b1c935077d3" alt="Create Group" />
 </details>
 
@@ -86,7 +86,7 @@ Once this is completed the user can view that group in their My Groups page.
 This page is where the user can see all of the groups they are a member of. The easiest way to get here is through the Home page, but it can also be accessed from My Preferences and the Create Group pages. In the My Groups page, each group has information displayed including the name, group ID, date created, and join code.
 
 <details>
-<summary="color: blue; font-weight: bold;">My Groups</summary>
+<summary>My Groups</summary>
 <img src="https://github.com/user-attachments/assets/9a325177-3cca-40d3-aa4a-11c9582b02a1" alt="My Groups" />
 </details>
 
@@ -97,17 +97,26 @@ A significant amount of information is shown on this page, and it has some extra
 
 
 <details>
-<summary="color: blue; font-weight: bold;">Group Page</summary>
+<summary>Group Page</summary>
 <img src="https://github.com/user-attachments/assets/0f09eade-462b-4c9c-a2dc-47b97bf0be87" alt="Group Page" />
 </details>
 
 Next is the capability to invite new members. This is as easy as entering the individual's email address and clicking Send Invite. After that the user who was invited will see the invitation to join in their My Groups page.
 
 <details>
-<summary="color: blue; font-weight: bold;">Join group from My Groups</summary>
+<summary>Join group from My Groups</summary>
 <img src="https://github.com/user-attachments/assets/f294c418-d78b-4dc3-af95-0d394a83b8e2" alt="Join group from My Groups" />
 </details>
 
+All of this is followed by a list of the group members with a few details about each, mainly including name, email address and cuisine preferences. (Address will not be included in final version)
+
+### Create Event
+Upon clicking the Create Event button, the user will be taken to a page that functions as an automatic search for restaurants that meet the group selection criteria. Right now the criteria includes any preference any group member has selected, and this will be refined for the final version.
+
+<details>
+<summary>Group Event</summary>
+<img src="https://github.com/user-attachments/assets/7c38152b-2788-4e1e-bf08-dc4ae85e6454" alt="Group Event" />
+</details>
 
 
 
