@@ -38,6 +38,12 @@ Once at the group page there are two methods for inviting someone. You may send 
 ![image](https://github.com/user-attachments/assets/b4aafe60-2c15-4bd3-8a46-2de084e47a76)
 From the Landing Page, select My Groups. 
 
+![image](https://github.com/user-attachments/assets/9881b54b-8e5c-4915-8cc1-f1c36fcbf3e2)
+Select Join a Group.
+
+![image](https://github.com/user-attachments/assets/468e9d54-a91f-4a2d-8bfc-6e8e3163009f)
+Enter the 6-digit join code provided to you by the group founder. Alternately check your email inbox for an invite to the group.
+
 # Selecting Cuisine Preferences
 ![image](https://github.com/user-attachments/assets/b1ed1476-c5dc-4478-9fd4-f05275b7d0a3)
 
