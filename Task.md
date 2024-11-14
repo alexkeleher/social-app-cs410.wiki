@@ -13,15 +13,30 @@
 ## Load User Preferences from DB And Persist User Preferences to DB
 ## select preferred cuisine
 ## Load User Preferences from DB And Persist User Preferences to DB
+## Location Page UI
+## Requirements for app supported by yelp api
+## Group member page ui
+## group created successfully page ui
+## invite received page ui
+## multiple groups creation
+## logged in user info readily available for every page
+## selected group page ui
+## finish migrating to jwt authentication
+## name group possibility
+## deploy app infrastructure
+##  frontend backend communication
+## user stories
+## login sessions
+## sample data to database
+## formatter
+## database schema
+## setup linter
+## typescript instead of javascript
+## setup testing framework
+## write tests for crud operations
+## scheduling page ui
+## 
 ##
-##
-##
-##
-##
-##
-
-
-
 
 # In Progress
 ## Write tests for the operations 
