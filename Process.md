@@ -20,6 +20,7 @@ From the Login page enter your email address and password. Click the login butto
 From the Landing Page click on Create a group. This will bring you to the group creation page.
 
 ![image](https://github.com/user-attachments/assets/c4b4ad04-a272-4e72-bae6-82f807d803fe)
+
 Enter a name for the group and click create group.
 
 # Sending Group Invites
