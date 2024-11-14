@@ -1,4 +1,7 @@
 # Creating an Account
+![image](https://github.com/user-attachments/assets/c90a072c-ba4b-4b0a-85bb-a8057e9b6e6c)
+
+From the Login page click on "Don't have a Group Eats account? Register"
 
 # How to Login
 
