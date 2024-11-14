@@ -102,10 +102,10 @@ Click on Show Price and Distance Preferences.
 ![image](https://github.com/user-attachments/assets/9bb51b6f-46d3-4f1f-9e6a-ba928ca93855)
 
 Move the sliders to the desired price level and distance. 
-Min price: $
-Max Price: $$$$
-Min Distance (in miles): 1 Mile
-Max Distance (in miles): 20 Miles
+Min price: $  
+Max Price: $$$$  
+Min Distance (in miles): 1 Mile  
+Max Distance (in miles): 20 Miles  
 Click Save Preferences.
 
 
