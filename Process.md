@@ -128,3 +128,22 @@ Click Save Preferences.
 # Creating a Event
 ![image](https://github.com/user-attachments/assets/0420807c-854e-4508-8bd8-0d7a26c6c99c)
 
+From the Landing Page select My Groups.
+
+![image](https://github.com/user-attachments/assets/84846bbf-5d8a-4e96-bf16-ce4d954ec017)
+
+
+From the My Groups page select the group having the event. 
+
+![image](https://github.com/user-attachments/assets/a31a94ce-e47b-493c-8e89-9111f0c36fc9)
+
+
+At the bottom of the selected groups page, click on Create Event.
+
+![image](https://github.com/user-attachments/assets/6bb4416d-ee03-4624-a0ca-608fe14a9bd0)
+
+
+The selected preferences of the group will be selected and a list of restaurants that meet the criteria will be displayed. 
+
+
+
