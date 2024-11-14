@@ -6,7 +6,7 @@
 
 
 # In Progress
-
+## Write tests for the operations 
 
 # Planned
 ## User can view historic past events that were generated for this group.
