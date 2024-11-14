@@ -9,7 +9,7 @@
 
 
 # Planned
-##User can view historic past events that were generated for this group.
+## User can view historic past events that were generated for this group.
 
 Collection of Process, Interface, and Task pages.
 
