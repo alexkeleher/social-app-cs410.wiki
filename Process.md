@@ -17,11 +17,17 @@ From the Login page enter your email address and password. Click the login butto
 
 # Creating a Group
 ![image](https://github.com/user-attachments/assets/0e87b65e-ed13-4546-8f4d-80fc9a3b1469)
+From the Landing Page click on Create a group. This will bring you to the group creation page.
 
+![image](https://github.com/user-attachments/assets/c4b4ad04-a272-4e72-bae6-82f807d803fe)
+Enter a name for the group and click create group.
 
 # Sending Group Invites
 ![image](https://github.com/user-attachments/assets/facbdf50-ee7a-4a2e-92cb-ba13c4fc88b0)
+From the Landing Page select My Groups. Select the group for which you would like to invite someone.
 
+![image](https://github.com/user-attachments/assets/ac6534b0-57c0-4226-9558-e2b13e9c6817)
+Once at the group page there are two methods for inviting someone. You may send them a join code on the group page which they can use to join your group. Alternatively you may enter their email address and an invite will be sent to their email inbox.
 
 # Joining a Group
 ![image](https://github.com/user-attachments/assets/b4aafe60-2c15-4bd3-8a46-2de084e47a76)
