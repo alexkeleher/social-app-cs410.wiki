@@ -63,18 +63,67 @@ Enter the 6-digit join code provided to you by the group founder. Alternately ch
 # Selecting Cuisine Preferences
 ![image](https://github.com/user-attachments/assets/b1ed1476-c5dc-4478-9fd4-f05275b7d0a3)
 
+From the Landing Page, select My Preferences.
+
+![image](https://github.com/user-attachments/assets/3dd19326-6c98-4f74-b909-7e6217289dfb)
+
+Click on Show Cuisine Preferences.
+
+![image](https://github.com/user-attachments/assets/6fd76d2a-506c-440d-86c4-93d7feeae3ce)
+
+Click on your desired cuisines and click Save Preferences.
+
+
 
 # Setting Your Location
 ![image](https://github.com/user-attachments/assets/a1f81012-df20-4936-9510-6ff44020ed08)
+
+From the Landing Page, select My Preferences.
+
+![image](https://github.com/user-attachments/assets/64cf1249-5d9b-4795-b275-9636cd35d8e9)
+
+Click on Show Location Preferences.
+
+![image](https://github.com/user-attachments/assets/990133b2-7c51-4e09-a735-141cd2a948aa)
+
+Enter your current address. Click Save Preferences.
+
 
 
 # Setting Price and Distance Preferences
 ![image](https://github.com/user-attachments/assets/63979b9e-d841-4c13-8b6e-ea9bfadb8ad2)
 
+From the Landing Page, select My Preferences.
+
+![image](https://github.com/user-attachments/assets/d6670ebb-fffc-4643-9306-4eea187c9e37)
+
+Click on Show Price and Distance Preferences.
+
+![image](https://github.com/user-attachments/assets/9bb51b6f-46d3-4f1f-9e6a-ba928ca93855)
+
+Move the sliders to the desired price level and distance. 
+Min price: $
+Max Price: $$$$
+Min Distance (in miles): 1 Mile
+Max Distance (in miles): 20 Miles
+Click Save Preferences.
+
+
 
 # Setting Your Schedule Preference
 ![image](https://github.com/user-attachments/assets/281b6c25-77b5-4ad5-bf83-39ad4a3cfa10)
 
+From the Landing Page, select My Preferences.
+
+![image](https://github.com/user-attachments/assets/937e6828-b25a-47ba-9dc6-60e9688638f6)
+
+Click Show Schedule Preferences.
+
+![image](https://github.com/user-attachments/assets/9ce716c6-d7f2-49fe-ae13-c807df23963e)
+
+Click on one hour blocks to add them to your availability. Select entire days by clicking on the day of the weeks column heading. Select an hour block of the same time for every day that week by selecting the row's time heading. 
+
+Click Save Preferences.
 
 # Creating a Event
 ![image](https://github.com/user-attachments/assets/0420807c-854e-4508-8bd8-0d7a26c6c99c)
