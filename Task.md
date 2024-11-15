@@ -15,9 +15,10 @@
 
 
 
- ## select price range from the 
+ ## select price range
 * ### from the landing page select my preferences
 * ### then from there select show price and distance preference
+* ### from there decide how expensive or cheap you desire your preferred destination to be.
 
 
 
