@@ -1,6 +1,20 @@
  # User Task
-* ## logout button to every page to be able to exit whenever
-* ## Be allowed to send out invitations to a group with 
+##  send out invitations to a group member
+### open the app and find the landing page after that manuever to the create group section from the bar
+### then from the create group section
+
+
+
+
+
+
+
+
+
+
+
+
+
 * ## User can send an invite to someone who is not in the group yet by entering their email and clicking Send Invite button
 * ## store user profiles, including preferences, in the database so data persists across sessions.
 * ## select price range from the 
