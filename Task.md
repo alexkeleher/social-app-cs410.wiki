@@ -18,7 +18,10 @@
  ## select price range from the 
 * ### from the landing page select my preferences
 * ### then from there select show price and distance preference
-* ## create profile with dining preferences
+
+
+
+## create profile with dining preferences
 * ## test that users can successfully register and log in, so we can ensure the app works as expected.
 * ## provide availability
 * ## Ability to be a member of multiple groups
