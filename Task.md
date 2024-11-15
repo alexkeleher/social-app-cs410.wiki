@@ -1,6 +1,6 @@
  # User Task
 ##  Send out invitations to a group member
-### * open the app and find the landing page after that maneuver to the create group section from the bar.
+* ###  open the app and find the landing page after that maneuver to the create group section from the bar.
 * ### then from the create group section select create group
 * ### from there select group then invite person with link
 * ### with the link send it via email or text messaging
@@ -15,11 +15,9 @@
 
 
 
-
-
-* ## User can send an invite to someone who is not in the group yet by entering their email and clicking Send Invite button
-* ## store user profiles, including preferences, in the database so data persists across sessions.
-* ## select price range from the 
+ ## select price range from the 
+*### from the landing page select my preferences
+*### then from there select show price and distance preference
 * ## create profile with dining preferences
 * ## test that users can successfully register and log in, so we can ensure the app works as expected.
 * ## provide availability
