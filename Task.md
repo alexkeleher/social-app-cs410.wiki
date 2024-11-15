@@ -34,8 +34,7 @@
 * ## setup testing framework
 * ## write tests for crud operations
 * ## scheduling page ui
-* ## 
-* ##
+
  # In Progress
 * ## Write tests for the operations 
 * ## test API integrations, so that external data is correctly pulled and displayed.
