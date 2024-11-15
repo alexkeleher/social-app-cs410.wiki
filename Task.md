@@ -1,9 +1,9 @@
  # User Task
 ##  Send out invitations to a group member
-### open the app and find the landing page after that maneuver to the create group section from the bar.
-### then from the create group section select create group
-### from there select group then invite person with link
-### with the link send it via email or text messaging
+### * open the app and find the landing page after that maneuver to the create group section from the bar.
+* ### then from the create group section select create group
+* ### from there select group then invite person with link
+* ### with the link send it via email or text messaging
 
 
 
