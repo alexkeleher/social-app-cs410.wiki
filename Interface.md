@@ -92,13 +92,13 @@ This page is where the user can see all of the groups they are a member of. The 
 
 From here the user can navigate back to create a new group, change their preferences, or join a new group. We'll get to joining a group later. Right now we want to look at a group page, and we can do that by simply clicking on the group card. Once the user has done that a page similar to this will appear.
 
-
+### Group Page
 A significant amount of information is shown on this page, and it has some extra capabilities. Information such as the group name, ID, and join code is again displayed at the top, followed by the group's combined preferences. In the example group we can see that all the members have selected Italian, all but one is OK with Mexican, and there's a smattering of other types of cuisine. The group's central location will not be displayed in the final version.
 
 
 <details>
 <summary>Group Page</summary>
-<img src="https://github.com/user-attachments/assets/0f09eade-462b-4c9c-a2dc-47b97bf0be87" alt="Group Page" />
+<img src="https://github.com/user-attachments/assets/66aea24d-f24d-4f84-b5cb-f94c8fb1d442" alt="Group Page" />
 </details>
 
 Next is the capability to invite new members. This is as easy as entering the individual's email address and clicking Send Invite. After that the user who was invited will see the invitation to join in their My Groups page.
@@ -108,16 +108,27 @@ Next is the capability to invite new members. This is as easy as entering the in
 <img src="https://github.com/user-attachments/assets/f294c418-d78b-4dc3-af95-0d394a83b8e2" alt="Join group from My Groups" />
 </details>
 
-All of this is followed by a list of the group members with a few details about each, mainly including name, email address and cuisine preferences. (Address will not be included in final version)
+All of this is followed by a list of the group members with a few details about each including name, email address, and cuisine preferences. 
+
+The group availability section displays a grid the weekly availability of the combined group members. Each day is split into Morning, Afternoon and Evening. Only times in which all members are available are shown, and the next available time is singled out in the Next Group Availability section.
 
 ### Create Event
-Upon clicking the Create Event button, the user will be taken to a page that functions as an automatic search for restaurants that meet the group selection criteria. Right now the criteria includes any preference any group member has selected, and this will be refined for the final version.
 
 <details>
-<summary>Group Event</summary>
-<img src="https://github.com/user-attachments/assets/7c38152b-2788-4e1e-bf08-dc4ae85e6454" alt="Group Event" />
+<summary>Automatic Event</summary>
+<img src="https://github.com/user-attachments/assets/a39d429d-1e6b-4cb8-8672-2398e3d3aa6e" alt="Join group from My Groups" />
 </details>
 
 
+There are two ways to create a Group Event. Upon clicking the Create Event - Automatic button an event will be created that includes the day, time and restaurant. This event creates a notification that all group members will see at the top of any page they are currently visiting. The Automatic Event provides the ability to easily create an event with zero input from the group aside from selecting their individual preferences. 
+
+
+
+<details>
+<summary>Manual Event</summary>
+<img src="https://github.com/user-attachments/assets/ca4c6800-2438-47f2-b255-5dc8da4173b5" alt="Group Event" />
+</details>
+
+When the Create Event - Manual button is selected, the user will be taken to a page that functions as a manual search for restaurants that meet the group selection criteria. The criteria includes any preference any group member has selected, a generally close proximity to the central location, and the group's availability. The user can change cuisine preferences and select any date and time that matches group availability
 
 
